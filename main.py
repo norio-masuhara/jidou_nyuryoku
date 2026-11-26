@@ -6,7 +6,7 @@ def make_resume(text):
     shokureki = []
     for line in lines[3:]:
         parts = line.split(' ')
-        shokureki.append(parts[0] + '：' + parts[1])
+        shokureki.append(parts[0] + '：' + parts[1] + ' ' + parts[2])
     shokureki_text = '\n'.join(shokureki)
 
     with open('template.txt', encoding='utf-8') as f:
