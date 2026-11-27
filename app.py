@@ -7,4 +7,4 @@ if uploaded:
     text = uploaded.read().decode('utf-8')
     name, result = make_resume(text)
     st.text(result)
-
+    st.download_button('結果をダウンロード', result, file_name=name + '.txt')
