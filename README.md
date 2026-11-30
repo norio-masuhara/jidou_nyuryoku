@@ -10,16 +10,16 @@
 
 ## 画面で使う(Streamlit版)
 
-1. Streamlit を入れる(初回のみ)
-
-```
-pip install streamlit
-```
-
-2. `jidou_nyuryoku` フォルダに移動して起動する
+1. `jidou_nyuryoku` フォルダに移動して、必要なライブラリを入れる(初回のみ)
 
 ```
 cd jidou_nyuryoku
+pip install -r requirements.txt
+```
+
+2. 起動する
+
+```
 streamlit run app.py
 ```
 
